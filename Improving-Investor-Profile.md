@@ -11,7 +11,7 @@ Public profiles from LinkedIn or from company website will give you an idea on w
 Select “Portfolio Manager” if unsure.
 
 
-
+![img111](https://github.com/DaltonLov/test/assets/142223711/e1793ccf-e157-4b9f-aaf4-bdecb8fac8e2)
 ![img1](https://github.com/DaltonLov/test/assets/142223711/8e0adc56-cda8-45f5-9ac5-7bf81b5ac969)
 ![impinvprof1](https://github.com/DaltonLov/test/assets/142223711/c0f0e5f7-5fb6-417e-bfbf-a9fe24157c18)
 
