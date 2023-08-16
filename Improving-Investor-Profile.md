@@ -1,10 +1,16 @@
-Updating or improving of a user investor profile is necessary when an investor has changed firms.
+## Updating or improving of user investor profile is necessary when an investor has changed firms.
 
-**NOTE:** If you update existing user/investor, **_please do not just change the company name_**, rather check if the company already exists in the system (should show with autofill) or alternatively change the name when you pull the company. Technically, what happens is that when you change the company name and save, schedulR creates a new company - with a new company ID. We don’t want to have multiple company IDs for a single firm/company.
+### 1. Email
 
-If the company does not exist yet on schedulR, create profile for the company.
+Email is the ‘_unique identifier_’. This means it is not possible to use the same email twice in the system (but is possible that two users have the same assistant, with the same email).
 
-We now proceed to updating the investor profile
+If the e-mail address is not given, see if there are other people of the same firm in the system and apply the same format for the person entering. If there is no one in the system, try to find the e-mail (or at least the format of the e-mail used).
+
+### 2. Investor Type
+Public profiles from LinkedIn or from company website will give you an idea on what type of investor the user is.
+Select “Portfolio Manager” if unsure.
+
+![improving invprof1](https://github.com/DaltonLov/test/assets/142223711/e301342c-943e-40dd-8f37-1ee97953166d)
 
 
 
