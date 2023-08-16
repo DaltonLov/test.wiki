@@ -1,4 +1,4 @@
-## Updating or improving of user investor profile is necessary when an investor has changed firms.
+### Updating or improving of user investor profile is necessary when an investor has changed firms.
 
 ### 1. Email
 
