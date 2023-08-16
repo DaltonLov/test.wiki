@@ -10,9 +10,7 @@ If the e-mail address is not given, see if there are other people of the same fi
 Public profiles from LinkedIn or from company website will give you an idea on what type of investor the user is.
 Select “Portfolio Manager” if unsure.
 
+![img1](https://github.com/DaltonLov/test/assets/142223711/326c2196-849a-474c-84a0-0716bfcd2b42)
 
-![img111](https://github.com/DaltonLov/test/assets/142223711/e1793ccf-e157-4b9f-aaf4-bdecb8fac8e2)
-![img1](https://github.com/DaltonLov/test/assets/142223711/8e0adc56-cda8-45f5-9ac5-7bf81b5ac969)
-![impinvprof1](https://github.com/DaltonLov/test/assets/142223711/c0f0e5f7-5fb6-417e-bfbf-a9fe24157c18)
 
 
