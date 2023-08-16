@@ -27,7 +27,7 @@ Use the address where the person is located. This means that in some cases the p
 
 ![img2](https://github.com/DaltonLov/test/assets/142223711/eb3bb3b1-f190-4d3b-97d5-c0d45b37d9e4)
 
-### 7. Personally managed AuM
+### 7. Personally Managed AuM
 If the investor runs a fund, that will be the size of the fund. Here we are using brackets, so user does not have to provide exact figure (and brackets are easier to sort). The information  is provided on the fact sheet of the fund. 
 
 When googling the fund, the size of the fund should be visible. In case the person manages various funds, the values can be added together and in case no information can be found, the bracked “not disclosed” can be chosen.
