@@ -1,5 +1,3 @@
-### Updating or improving of user investor profile is necessary when an investor has changed firms.
-
 ### 1. Email
 
 Email is the ‘_unique identifier_’. This means it is not possible to use the same email twice in the system (but is possible that two users have the same assistant, with the same email).
