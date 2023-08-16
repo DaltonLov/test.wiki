@@ -1,6 +1,6 @@
 ### Updating or improving of user investor profile is necessary when an investor has changed firms.
 
-### 1. Email
+### 1. [Email](https://github.com/DaltonLov/test/assets/142223711/c1541303-a7ac-45e7-95a7-9c7ed0bab450)
 
 Email is the ‘_unique identifier_’. This means it is not possible to use the same email twice in the system (but is possible that two users have the same assistant, with the same email).
 
